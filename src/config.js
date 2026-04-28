@@ -11,7 +11,6 @@ export const config = {
   llmProvider:   process.env.LLM_PROVIDER || 'openai',
   anthropicApiKey: process.env.ANTHROPIC_API_KEY,
   openaiApiKey:    process.env.OPENAI_API_KEY,
-  managed:       process.env.MANAGED === 'true',
 };
 
 export function validateConfig() {
